@@ -287,7 +287,7 @@ export function Portrait3DStage({
           <span className="font-mono-tech text-[10px] uppercase tracking-[0.14em] text-[var(--text-muted)] truncate">
             {hasInteracted
               ? PERSONA_META[mode].hint
-              : "Usap / Hover Portrait to Reveal"}
+              : "Hover or Swipe Portrait to Reveal"}
           </span>
           <span className="font-mono-tech text-[10px] text-[var(--accent)] shrink-0">
             Interactive 3D

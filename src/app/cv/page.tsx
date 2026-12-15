@@ -16,7 +16,7 @@ import { PrintCvButton } from "@/components/PrintCvButton";
 
 export const metadata: Metadata = {
   title: "Curriculum Vitae (CV)",
-  description: `Updated ATS-friendly CV for ${PROFILE.fullName} (GPA ${PROFILE.gpa}, 118 SKS), Computer Science student, developer, workplace automation builder, and creative media editor.`,
+  description: `Updated ATS-friendly CV for ${PROFILE.fullName} (GPA ${PROFILE.gpa}, ${PROFILE.creditsCompleted}), Computer Science student, developer, workplace automation builder, and creative media editor.`,
 };
 
 export default function CvPage() {
@@ -99,8 +99,8 @@ export default function CvPage() {
           <div className="flex flex-wrap items-baseline justify-between gap-2">
             <div>
               <h3 className="text-sm font-bold text-[#111827]">
-                Universitas Bunda Mulia (UBM), Bachelor of Computer Science (S1
-                Informatika)
+                Universitas Bunda Mulia (UBM), Bachelor of Computer Science
+                (Informatics)
               </h3>
               <p className="text-xs text-[#4b5563]">
                 Faculty of Technology &amp; Design · Current GPA:{" "}
@@ -120,8 +120,9 @@ export default function CvPage() {
           </p>
           <div className="flex flex-wrap items-baseline justify-between gap-2 pt-1">
             <p className="text-xs text-[#374151]">
-              <strong>SMA Ananda Bekasi</strong>, Natural Science Major (IPA) ·
-              Vice Chairman BIYODA, GoodNews Journalism, KIR, NaMO 2020
+              <strong>SMA Ananda Bekasi</strong>, Natural Science Major · Vice
+              Chairman BIYODA, GoodNews Journalism, Youth Science Club (KIR),
+              NaMO 2020
             </p>
             <span className="font-mono-tech text-xs text-[#4b5563]">
               2020 – 2023

@@ -51,9 +51,9 @@ export function ResearchSection() {
             </h2>
           </div>
           <p className="text-sm sm:text-base text-[var(--text-muted)] max-w-md leading-relaxed">
-            Workplace tax automation, undergraduate cybersecurity research, UMKM
-            tooling demos, and architecture studies, each labeled by its real
-            stage.
+            Workplace tax automation, undergraduate cybersecurity research,
+            small-business tooling demos, and architecture studies, each labeled
+            by its real stage.
           </p>
         </div>
 

@@ -41,12 +41,12 @@ export function ContactSection() {
 
   const buildPayload = () => {
     const intro = senderName.trim()
-      ? `Halo ${PROFILE.nickname}, saya ${senderName.trim()}.`
-      : `Halo ${PROFILE.nickname},`;
+      ? `Hi ${PROFILE.nickname}, I am ${senderName.trim()}.`
+      : `Hi ${PROFILE.nickname},`;
     const body = message.trim()
       ? message.trim()
-      : "Saya tertarik untuk berdiskusi lebih lanjut setelah melihat portofolio web Anda.";
-    return `${intro}\n\nTopik: ${inquiryType}\n\n${body}`;
+      : "I would love to connect after checking out your portfolio website.";
+    return `${intro}\n\nTopic: ${inquiryType}\n\n${body}`;
   };
 
   const sendViaWhatsApp = (e: React.FormEvent) => {

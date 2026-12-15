@@ -119,10 +119,10 @@ export const PROFILE = {
   location: "Bekasi / Jakarta, Indonesia",
   university: "Universitas Bunda Mulia (UBM)",
   faculty: "Faculty of Technology & Design",
-  major: "S1 Informatics (Computer Science)",
+  major: "B.Sc. in Informatics (Computer Science)",
   cohort: "2023 – Present",
   gpa: "3.11",
-  creditsCompleted: "118 SKS",
+  creditsCompleted: "118 Credits",
   email: "putradharma176@gmail.com",
   whatsappDisplay: "0812-2374-5971",
   whatsappUrl: "https://wa.me/6281223745971",
@@ -213,7 +213,7 @@ export const PROJECTS: ProjectItem[] = [
     summary:
       "Personal Mandarin learning PWA featuring the complete HSK 1 to 6 (4,991 words) and HSK 3.0 Band 1 to 9 (10,969 words) lexicon, SM-2 spaced repetition, interactive Hanzi stroke checking, 4-tone visualization, and Supabase cloud sync.",
     problem:
-      "Indonesian Mandarin learners usually jump between separate dictionaries, flashcard apps, stroke writers, and tone charts without one cohesive study workflow tailored in Bahasa Indonesia.",
+      "Indonesian Mandarin learners usually jump between separate dictionaries, flashcard apps, stroke writers, and tone charts without one cohesive study workflow tailored to their native language.",
     objectives: [
       "Combine HSK vocabulary lookup, SM-2 spaced repetition, Hanzi stroke practice, tone training, and grammar inside one fast web and PWA interface.",
       "Keep daily study smooth across desktop and mobile with Supabase Auth and PostgreSQL sync.",
@@ -263,7 +263,7 @@ export const PROJECTS: ProjectItem[] = [
       "Technical SEO: Google Site Verification, robots.txt, sitemap.xml, canonical URLs, and JSON-LD",
     ],
     myContribution:
-      "Co-developed with teammate (txc) for Python Web Framework UAS. Authored 5 of 7 commits: Three.js 3D scroll experience, dark/light theme switcher, anime mascot and trending carousel, mobile layout/modal fixes, and technical SEO (robots.txt, sitemap.xml, canonical, JSON-LD).",
+      "Co-developed with teammate (txc) for a Python Web Framework final project. Authored 5 of 7 commits: Three.js 3D scroll experience, dark/light theme switcher, anime mascot and trending carousel, mobile layout/modal fixes, and technical SEO (robots.txt, sitemap.xml, canonical, JSON-LD).",
     stack: ["Python", "FastAPI", "Jinja2", "Three.js", "Chart.js", "Scikit-learn", "NumPy", "PostgreSQL (Supabase)", "GitHub Actions"],
     verifiedModules: ["/", "/catalog", "/predict", "/contact", "inferensi.py", "routers/api.py"],
     commitsNote: "Co-developed with txc · 5 commits by skuvisx",
@@ -333,7 +333,7 @@ export const PROJECTS: ProjectItem[] = [
       "14-event timeline and interactive 4-question quiz",
     ],
     myContribution:
-      "Designed and coded solo (10/10 commits on main) for UBM Informatics UTS, writing all 12 React sections, the toxicity analyzer, charts, 3D scene, and deployment.",
+      "Designed and coded solo (10/10 commits on main) for a UBM Informatics midterm project, writing all 12 React sections, the toxicity analyzer, charts, 3D scene, and deployment.",
     stack: ["Next.js 14", "React 18", "JavaScript", "Tailwind CSS", "Three.js (R3F)", "Framer Motion", "Recharts"],
     verifiedModules: ["ToxicityAnalyzer", "HeatmapToxicComments", "CommentSimulator", "StorySimulation", "CyberbullyingBarChart", "QuizSection"],
     commitsNote: "Original repo · 10 commits by skuvisx",
@@ -362,7 +362,7 @@ export const PROJECTS: ProjectItem[] = [
     ],
     verifiedFeatures: [
       "Bcrypt login/register, profile management, and separate Admin/User dashboards",
-      "Wallet flows: Top-up, Send Balance (Kirim), Pay Service (Bayar), and Master CRUD",
+      "Wallet flows: Top-up, Peer Balance Transfers, Service Payments, and Master CRUD",
       "Printable/PDF Transaction Receipts (/transaksi/{id}) and 6 printable/CSV-exportable reports",
       "Server-side validation, error handlers, and responsive Android mobile bottom-navigation bar",
     ],
@@ -387,7 +387,7 @@ export const PROJECTS: ProjectItem[] = [
     accentHex: "#EC4899",
     embeddable: true,
     summary:
-      "Zero-dependency single-file awareness portal created for UBM Cyberpsychology UAS, helping students recognize gaming addiction loops through self-check prompts, habit tracking, wellness reads, and campaign media.",
+      "Zero-dependency single-file awareness portal created for a UBM Cyberpsychology final project, helping students recognize gaming addiction loops through self-check prompts, habit tracking, wellness reads, and campaign media.",
     problem:
       "Students caught in compulsive gaming cycles need a fast, approachable self-check page that opens instantly on any phone or laptop.",
     objectives: [
@@ -396,13 +396,13 @@ export const PROJECTS: ProjectItem[] = [
     ],
     verifiedFeatures: [
       "Single-file HTML/CSS/JS build with near-instant page load",
-      "Sections: Edukasi, Self-Check, Habits Tracker, Wellness Blog, and Media Kampanye",
-      "Live deployment on Vercel for UBM Cyberpsychology UAS",
+      "Sections: Education, Self-Check, Habits Tracker, Wellness Blog, and Campaign Media",
+      "Live deployment on Vercel for a UBM Cyberpsychology final presentation",
     ],
     myContribution:
       "Built and deployed solo (6/6 commits on main) on Vercel.",
     stack: ["HTML5", "CSS3", "Vanilla JavaScript", "Vercel"],
-    verifiedModules: ["Edukasi", "Self-Check", "Habits Tracker", "Wellness Blog", "Media Kampanye"],
+    verifiedModules: ["Education", "Self-Check", "Habits Tracker", "Wellness Blog", "Campaign Media"],
     commitsNote: "Original repo · 6 commits by skuvisx",
   },
 ];
@@ -419,7 +419,7 @@ export const RESEARCH_AND_RD: ResearchItem[] = [
     methodology: [
       "Automated CORETAX DPP vs GL PK matching in Excel and Python to flag matched records, missing entries, and value differences faster",
       "Created a batch document auto-renamer capable of processing hundreds to thousands of documents in one standardized naming run",
-      "Cut repetitive manual filing errors and sped up monthly VAT (PPN) and PPh recap preparation",
+      "Cut repetitive manual filing errors and sped up monthly VAT and income tax recap preparation",
     ],
     stack: ["Python", "Excel Automation", "Batch File Processing", "CORETAX & E-Faktur", "GL Reconciliation"],
     highlightNote:
@@ -445,11 +445,11 @@ export const RESEARCH_AND_RD: ResearchItem[] = [
   {
     id: "rapikas-umkm",
     code: "03",
-    title: "RapiKas: WhatsApp Cashflow & Stock Assistant for Indonesian UMKM",
-    category: "FinTech · UMKM Tooling",
+    title: "RapiKas: WhatsApp Cashflow & Stock Assistant for Indonesian SMEs",
+    category: "FinTech · Small Business Tooling",
     status: "Product Demo · IG Reel",
     summary:
-      "Showcased via Instagram Reels (Dec 2026): a chat-first bookkeeping and inventory assistant built for Indonesian micro-enterprises (30.2M+ UMKM), turning everyday WhatsApp expense texts or receipt photos into structured COGS, stock updates, and daily net profit.",
+      "Showcased via Instagram Reels (Dec 2026): a chat-first bookkeeping and inventory assistant built for Indonesian micro and small businesses (30.2M+ SMEs), turning everyday WhatsApp expense texts or receipt photos into structured COGS, stock updates, and daily net profit.",
     methodology: [
       "Removes heavy accounting dashboards so small business owners can record cashflow straight inside WhatsApp",
       "Shaped directly by real tax administration, bookkeeping, and coffee/retail floor experience",
@@ -552,7 +552,7 @@ export const VISUAL_DOSSIER: GalleryPhoto[] = [
     title: "KMB Dhammamitta UBM Cohort (2025 to 2026)",
     category: "Leadership",
     caption:
-      "Leading Period KMB-19 (Jun 2025 to Jun 2026): cross-division programs, budget tracking, inventory, and 52-slide financial LPJ.",
+      "Leading Period KMB-19 (Jun 2025 to Jun 2026): cross-division programs, budget tracking, inventory, and a 52-slide annual financial accountability report.",
     location: "Mudita Center · Jakarta",
     desktopSpan: "lg:col-span-7",
     objectPosition: "object-center",
@@ -585,7 +585,7 @@ export const VISUAL_DOSSIER: GalleryPhoto[] = [
     id: "waisak-joy",
     figure: "09 · Campus Ops",
     src: "/images/gallery-waisak.jpg",
-    title: "Waisak Celebration & Event Coordination",
+    title: "Vesak Celebration & Event Coordination",
     category: "Stage & Campus",
     caption:
       "Keeping campus events structured, warm, and smoothly executed from planning to stage.",
@@ -599,9 +599,9 @@ export const CREATIVE_HIGHLIGHTS: CreativeHighlight[] = [
   {
     id: "ig-rapikas",
     tag: "Product Demo · Dec 2026",
-    title: "RapiKas UMKM Reel",
+    title: "RapiKas SME Product Reel",
     description:
-      "Scripted, filmed, and edited a product demo introducing a WhatsApp cashflow and stock assistant for Indonesian micro-enterprises.",
+      "Scripted, filmed, and edited a product demo introducing a WhatsApp cashflow and stock assistant for Indonesian micro and small businesses.",
     platform: "Instagram Reels (@skuvis_)",
     href: "https://www.instagram.com/skuvis_/reel/Dgfn6UATwry/",
   },
@@ -697,7 +697,7 @@ export const SKILL_GROUPS: SkillGroup[] = [
     description:
       "Cross-functional discipline from tax administration, accounting, barista work, video editing, and leadership.",
     items: [
-      { name: "Excel, CORETAX & E-Faktur", context: "1 yr VAT/PPh tax recap & automation" },
+      { name: "Excel, CORETAX & E-Faktur", context: "1 yr VAT & income tax recap & automation" },
       { name: "Accurate Desktop", context: "Petty cash & accounting journals" },
       { name: "Project Management", context: "Dicoding Certified · KMB President" },
       { name: "Video & Photo Editing", context: "CapCut, Lightroom, Canva, Veo 3, TANZ" },
@@ -707,18 +707,18 @@ export const SKILL_GROUPS: SkillGroup[] = [
 ];
 
 export const COURSEWORK_HIGHLIGHTS = [
-  { course: "Algoritma Lanjut", grade: "A", credits: 4 },
-  { course: "Struktur Data", grade: "A", credits: 4 },
-  { course: "Statistik & Probabilitas", grade: "A", credits: 2 },
-  { course: "Cyber Security Forensics", grade: "B+", credits: 4 },
-  { course: "Rekayasa Perangkat Lunak", grade: "B+", credits: 4 },
-  { course: "Interaksi Manusia & Komputer", grade: "B+", credits: 4 },
-  { course: "Komputer Grafik", grade: "B+", credits: 2 },
-  { course: "Pemrograman Game", grade: "B+", credits: 4 },
-  { course: "Metode Riset TI", grade: "B+", credits: 2 },
+  { course: "Advanced Algorithms", grade: "A", credits: 4 },
+  { course: "Data Structures", grade: "A", credits: 4 },
+  { course: "Statistics & Probability", grade: "A", credits: 2 },
+  { course: "Cybersecurity Forensics", grade: "B+", credits: 4 },
+  { course: "Software Engineering", grade: "B+", credits: 4 },
+  { course: "Human-Computer Interaction", grade: "B+", credits: 4 },
+  { course: "Computer Graphics", grade: "B+", credits: 2 },
+  { course: "Game Programming", grade: "B+", credits: 4 },
+  { course: "IT Research Methods", grade: "B+", credits: 2 },
   { course: "Entrepreneurship", grade: "B+", credits: 4 },
-  { course: "Kecerdasan Buatan", grade: "B", credits: 4 },
-  { course: "Cyber Security", grade: "B", credits: 4 },
+  { course: "Artificial Intelligence", grade: "B", credits: 4 },
+  { course: "Cybersecurity", grade: "B", credits: 4 },
   { course: "UI/UX Design", grade: "B", credits: 4 },
 ];
 
@@ -740,7 +740,7 @@ export const EXPERIENCE_TIMELINE: ExperienceItem[] = [
   {
     id: "kmb-president",
     period: "Jun 2025 – Jun 2026",
-    role: "President (Ketua Umum)",
+    role: "President",
     organization: "KMB Dhammamitta (Universitas Bunda Mulia)",
     type: "Leadership",
     location: "North Jakarta · On-site",
@@ -748,7 +748,7 @@ export const EXPERIENCE_TIMELINE: ExperienceItem[] = [
       "Led the Buddhist student community at UBM for Period KMB-19, steering campus programs, financial accountability, and cross-university networks.",
     highlights: [
       "Directed organizational strategy, division coordination, and smooth handover to Period KMB-20",
-      "Managed organizational financial reporting, budget realization tracking, inventory documentation, and a 52-slide LPJ accountability presentation",
+      "Managed organizational financial reporting, budget realization tracking, inventory documentation, and a 52-slide annual accountability report",
       "Represented UBM on auditorium panels and across external Buddhist youth organizations",
     ],
   },
@@ -762,7 +762,7 @@ export const EXPERIENCE_TIMELINE: ExperienceItem[] = [
     description:
       "Managed monthly tax administration workflows, E-Faktur submissions, and internal automation scripts to cut repetitive spreadsheet and filing bottlenecks.",
     highlights: [
-      "Compiled and verified monthly VAT (PPN) and PPh tax recap data in Microsoft Excel and prepared E-Faktur submissions",
+      "Compiled and verified monthly VAT and income tax recap data in Microsoft Excel and prepared E-Faktur submissions",
       "Applied an internal CORETAX vs GL PK matching workflow to speed up monthly discrepancy checks",
       "Built a batch auto-rename program to standardize hundreds to thousands of tax document files in a single run",
     ],
@@ -784,29 +784,29 @@ export const EXPERIENCE_TIMELINE: ExperienceItem[] = [
   {
     id: "kmb-spiritual",
     period: "Oct 2023 – Jun 2025",
-    role: "Spiritual Coordinator & PR Activist (HUMAS)",
+    role: "Spiritual Coordinator & Public Relations Staff",
     organization: "KMB Dhammamitta (Universitas Bunda Mulia)",
     type: "Leadership",
     location: "Jakarta · UBM",
     description:
-      "Progressed from HUMAS PR Activist and Media Division to Spiritual Coordinator prior to serving as President.",
+      "Progressed from Public Relations Staff and Media Division to Spiritual Coordinator prior to serving as President.",
     highlights: [
-      "Coordinated campus spiritual sessions, Dharma discussions, Kathina Puja PR/registration, and Meet & Greet operator duties",
-      "Contributed poster design, photography, and Media Division videography/editing (Mitta Day)",
+      "Coordinated campus spiritual sessions, Dharma discussions, Kathina Puja public relations and registration, and Meet & Greet operator duties",
+      "Contributed poster design, photography, and Media Division videography and editing (Mitta Day)",
     ],
   },
   {
     id: "semasa-magix",
     period: "Apr 2024 – Jun 2026",
     role: "Event Crew & Volunteer Operator",
-    organization: "Semasa Di · Magix Metro Media (PRJ) · Berkah Dharma Lestari",
+    organization: "Semasa Di · Magix Metro Media (Jakarta Fair) · Berkah Dharma Lestari",
     type: "Work",
     location: "Jakarta, Indonesia · On-site",
     description:
       "Frontline crowd operations, visitor guidance, and live event operator across recurring Jakarta public events.",
     highlights: [
       "Gate Crew at Semasa Piknik (annual 2024 to 2026): visitor navigation and conducive crowd flow",
-      "Event Crew at Pekan Raya Jakarta Lebaran Fair (Magix Metro Media / Kopi Tubruk Gadjah)",
+      "Event Crew at Jakarta Fair (PRJ) Eid Festival with Magix Metro Media (Kopi Tubruk Gadjah booth)",
       "Volunteer Operator at Berkah Dharma Lestari for Master Hsin Ting Dhammatalks (Sep 2024)",
     ],
   },
@@ -828,7 +828,7 @@ export const EXPERIENCE_TIMELINE: ExperienceItem[] = [
 
 export const CERTIFICATIONS: CertificationItem[] = [
   {
-    title: "Gemini Certified University Student (Siswa Tersertifikasi Gemini)",
+    title: "Gemini Certified University Student",
     issuer: "Google for Education",
     period: "Dec 2026 – Dec 2029",
     credentialId: "Accredible Verified",
@@ -881,7 +881,7 @@ export const CERTIFICATIONS: CertificationItem[] = [
 ];
 
 export const ACADEMIC_COMPETITIONS = [
-  "GEMASTIK XVII 2024: Participant, Software Development Division (Pengembangan Perangkat Lunak)",
+  "GEMASTIK XVII 2024: Participant, Software Development Division",
   "National Mathematical Olympiad (NaMO) 2020: Participant (Math Q.A & Zenius)",
   "Vice Chairman, Buddhist Youth of Ananda (BIYODA), SMA Ananda Bekasi (2022 to 2023)",
 ];
